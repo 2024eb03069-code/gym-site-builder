@@ -1,0 +1,167 @@
+Build a modern, clean, mobile-friendly gym website for a local gym named Diamond Gym.
+The website should look professional, trustworthy, and optimized for local customers.
+
+🔹 Brand & Theme
+
+Gym Name: Diamond Gym
+
+Theme: Black + Dark Grey + Accent Blue
+
+Style: Fitness, strong, premium, motivational
+
+Font: Bold headings, clean readable body text
+
+Icons: Fitness & gym-related icons
+
+🔹 Hero Section (Top Section)
+
+Big bold heading:
+“Diamond Gym – Build Your Strength, Shape Your Future”
+
+Subheading:
+Best fitness & strength training gym in Sasaram
+
+CTA Buttons:
+
+Call Now
+
+Get Membership
+
+Background: Gym workout / fitness image
+
+🔹 About Section
+
+Title: About Diamond Gym
+
+Content:
+
+Diamond Gym is a fully equipped fitness center in Sasaram dedicated to helping you build strength, stamina, and confidence. Whether you are a beginner or an experienced lifter, our gym provides the right environment and equipment to achieve your fitness goals.
+
+🔹 Timings Section
+
+Title: Gym Timings
+
+Display in card or table format:
+
+Morning: 6:00 AM – 10:00 AM
+
+Evening: 4:00 PM – 10:00 PM
+
+🔹 Membership Packages Section
+
+Title: Membership Plans
+
+Show packages in pricing cards:
+
+Bronze
+
+Duration: 1 Month
+
+Price: ₹1600
+
+Silver
+
+Duration: 3 Months
+
+Original Price: ₹4800
+
+Discount: 15% OFF
+
+Final Price: ₹4080
+
+Gold
+
+Duration: 6 Months
+
+Original Price: ₹9600
+
+Discount: 25% OFF
+
+Final Price: ₹7200
+
+Diamond
+
+Duration: 12 Months
+
+Original Price: ₹19,200
+
+Discount: 35% OFF
+
+Final Price: ₹12,480
+
+Add a “Join Now” button on each card.
+
+🔹 Facilities / Features Section
+
+Title: Why Choose Diamond Gym
+
+Bullet points:
+
+Modern gym equipment
+
+Strength & weight training
+
+Clean & hygienic environment
+
+Suitable for beginners & advanced users
+
+Friendly and supportive atmosphere
+
+🔹 Location Section
+
+Title: Our Location
+
+Address:
+
+Hasnu Market, Grand Trunk Rd,
+Above The ICICI Bank,
+Khilanganj, Laxkariganj,
+Sasaram, Bihar – 821115
+
+Add:
+
+Embedded Google Maps section (placeholder map)
+
+🔹 Contact Section
+
+Title: Contact Us
+
+Details:
+
+📞 Phone Number: 8340642760
+
+📍 Location: Sasaram, Bihar
+
+Buttons:
+
+Call Now
+
+Get Directions
+
+🔹 Footer
+
+Include:
+
+© Diamond Gym – All Rights Reserved
+
+Small line: Designed for local fitness growth
+
+🔹 Technical Requirements
+
+Fully responsive (mobile, tablet, desktop)
+
+Fast loading
+
+Clean layout
+
+Simple navigation menu:
+
+Home
+
+About
+
+Plans
+
+Timings
+
+Contact
